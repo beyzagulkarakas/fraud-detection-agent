@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & model artifacts (too large for git, not redistributed)
+*.csv
+!results/*.csv
+*.pkl
+*.zip
+ieee-fraud-detection/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
